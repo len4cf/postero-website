@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { chapter, closing, contact } from "../../data/content";
+import { chapter, closing, contact, phoneIntl } from "../../data/content";
 import { EASE } from "../../lib/motion";
 import { Accent, RevealText } from "../motion/RevealText";
 import { Container } from "../ui/Container";
@@ -41,7 +41,7 @@ export function Closing() {
               <a href={`mailto:${contact.email}`} className={`${linkClass} [overflow-wrap:anywhere]`}>
                 {contact.email}
               </a>
-              <a href={`tel:+55${contact.phone.replace(/\D/g, "")}`} className={linkClass}>
+              <a href={`tel:+${phoneIntl}`} className={linkClass}>
                 {contact.phone}
               </a>
               <a href={contact.linkedin} target="_blank" rel="noreferrer" className={linkClass}>
