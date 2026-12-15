@@ -82,7 +82,7 @@ export function Footer({ linkBase = "" }: { linkBase?: string }) {
         <div className="flex flex-wrap items-center justify-between gap-x-10 gap-y-5 border-t border-line pt-8">
           <div className="flex flex-wrap gap-x-6 gap-y-2 text-xs text-dim">
             <span>
-              © 2021—{new Date().getFullYear()} Postero · Todos os direitos
+              © {new Date().getFullYear()} Postero · Todos os direitos
               reservados
             </span>
             <span>
