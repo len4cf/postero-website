@@ -219,4 +219,7 @@ export const contact = {
   linkedin: "https://www.linkedin.com/in/humberto-gomes-ferreira/",
   location: "Espirito Santo, Brasil",
   cnpj: "39.610.192/0001-93",
+  site: "posteroconsultoria.com.br",
 };
+
+export const phoneIntl = `55${contact.phone.replace(/\D/g, "")}`;
